@@ -1,0 +1,25 @@
+img {width: 300px;}
+h1 {text-align: center;
+font-size: 200px;
+color: rgb(244, 167, 238);
+font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;}
+
+h2 {font-size: 100px;
+text-align: center;}
+p {font-size: 1.5rem;}
+
+h3 {font-size: 50px;
+text-align: center;}
+
+header {
+  background-image: url('https://www.shutterstock.com/image-photo/assorted-fresh-bread-on-counter-260nw-2763732947.jpg');
+  background-size: cover;      /* Faz a imagem cobrir todo o espaço */
+  background-position: center; /* Centraliza a imagem */
+  background-repeat: no-repeat; /* Evita que a imagem fique se repetindo */
+    height:500px; 
+}
+
+header p {color: antiquewhite; }
+
+section {text-align: center;}
+footer section {font-size: 40px;}
